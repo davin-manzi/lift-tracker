@@ -48,7 +48,7 @@ toggle, share workout summary as an image, accounts + cloud sync (v2).
   device builds make the whenever-you're-free workflow much harder.
 
 ## Technical calls (Claude's, owner can override)
-- React + TypeScript + Vite. TypeScript catches mistakes early and reads well to recruiters.
+- React + Vite in plain JavaScript (owner is a beginner; converting to TypeScript is a later milestone).
 - Charts: Recharts. Routing: React Router. PWA: vite-plugin-pwa.
 - Storage: browser localStorage behind one small storage module, so v2 can swap in a database.
 - Estimated 1RM: Epley formula, `weight × (1 + reps / 30)`; a 1-rep set's e1RM is its weight.
@@ -56,10 +56,14 @@ toggle, share workout summary as an image, accounts + cloud sync (v2).
 - Hosting: Vercel or GitHub Pages (free), deployed from the GitHub repo.
 - Dark, gym-style look by default; mobile-first layout.
 
-## Where it's built
-Code lives in a GitHub repository. The owner clones it to their computer and works in
-VS Code, vibe coding with Claude Code's VS Code extension; runs it with `npm run dev`.
-Includes a README (with screenshots/GIF for LinkedIn) and IDEAS.md backlog.
+## Who writes it and where
+The owner types all the code themselves, to learn. Claude Code acts as a tutor
+(rules in `CLAUDE.md`): it gives small chunks of code with plain-language explanations,
+checks the owner's work, and doesn't edit code files unless asked. Lessons follow
+`ROADMAP.md` (setup → refresher → app → deploy → LinkedIn post).
+Code lives in a GitHub repo. The owner codes in VS Code on their home PC (or GitHub
+Codespaces) and uses the Claude Code cloud panel for learning, review and planning when away.
+Every session ends with commit + push.
 
 ## Left to the builder
 Exact visual styling, component structure, built-in exercise list contents.
