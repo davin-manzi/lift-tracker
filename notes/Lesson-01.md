@@ -16,3 +16,12 @@ console.log(exercises); and console.log(weight, reps);
 node practice/basics.js
 - node: the program that runs JavaScript files on your computer, outside a browser
 - practice/basics.js : it the path to the file " go into the practice folder and use basics.js.
+
+let setReps = [8, 8, 6]; 
+- makes an array; one variable that holds a list. Square brackets hold the list, and commas separate the items. Each number is the reps for one set
+
+setReps[0] 
+- picks outs one item by its position (its index), Counting starts at 0, so this is the first set
+
+setReps.length 
+- tells you how many items are in the list, which here means how many sets you did
