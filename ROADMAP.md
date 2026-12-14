@@ -5,7 +5,7 @@ panel), tell Claude **"let's do the next lesson"** and it will pick up from the 
 unchecked box. Each lesson is meant to fit into roughly one sitting.
 
 ## Part 0: Setup
-- [ ] **0. Get set up.** Install VS Code, Node.js, Git and the Claude Code extension; clone
+- [x] **0. Get set up.** Install VS Code, Node.js, Git and the Claude Code extension; clone
       this repo; make your first commit and push.
 
 ## Part 1: Refresher
@@ -50,3 +50,4 @@ as an image · accounts + cloud sync (v2, great second LinkedIn post) · convert
 ## Progress log
 <!-- Claude adds a line here when a lesson is finished, e.g.
 - 2026-12-20: Finished lesson 3. App runs locally. Next: components. -->
+- 2026-12-14: Finished lesson 0. Git set up, first commit (README) pushed to GitHub. Next: JavaScript basics.
