@@ -21,5 +21,15 @@ let bench = {
 };
 
 console.log(bench);
-console.log(bench.bench);
+console.log(bench.name);
 console.log(bench.reps[0]);
+
+// A recipe for working out the voluce of one set
+function setVolume(weight, reps) {
+    return weight * reps;
+}
+
+console.log(setVolume(135, 8));
+console.log(setVolume(185, 5));
+console.log(setVolume(bench.weight, bench.reps[0]));
+

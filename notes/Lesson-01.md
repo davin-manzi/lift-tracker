@@ -25,3 +25,10 @@ setReps[0]
 
 setReps.length 
 - tells you how many items are in the list, which here means how many sets you did
+
+rules to remember 
+- Objects: use a dot and a key name: bench.name, bench.weight
+- Arrays: use square brackets and a position number: setReps[0], and bench.press[2]
+
+## Step 3: Functions 
+- A function is a reusabel recipe: you write the steps once, give them a name, then call (use) them whenever you want, with different ingredients each time. Lifters care about volume, which is weigth x reps. 
